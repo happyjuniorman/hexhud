@@ -1,4 +1,4 @@
-![logo](../screenshots/102_Transparent_Label_Banner.png)
+![logo](https://github.com/Hypnootize/hexhud/blob/screenshots/102_Transparent_Label_Banner.png)
 
 <p align="center">
   <a href="https://comfig.app/huds/page/hexhud"><img src="https://i.imgur.com/0o80QUt.png"></a>
